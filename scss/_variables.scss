@@ -1,0 +1,56 @@
+// ==========================================================================
+// Obsidian & Emerald Bento Design System Variables
+// ==========================================================================
+
+$font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-display: 'Syne', $font-sans;
+$font-mono: 'JetBrains Mono', monospace;
+
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+
+:root,
+[data-theme="dark"] {
+  --bg-page: #07090e;
+  --bg-elevated: #0d111a;
+  --card-bg: rgba(15, 20, 31, 0.78);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-border-hover: rgba(16, 185, 129, 0.45);
+  --spotlight-color: rgba(16, 185, 129, 0.12);
+
+  --text-main: #f3f4f6;
+  --text-dim: #9ca3af;
+  --text-faint: #6b7280;
+
+  --brand-emerald: #10b981;
+  --brand-teal: #2dd4bf;
+  --brand-amber: #f59e0b;
+
+  --chip-bg: rgba(16, 185, 129, 0.1);
+  --chip-border: rgba(16, 185, 129, 0.24);
+  --nav-glass: rgba(10, 13, 20, 0.82);
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme="light"] {
+  --bg-page: #f5f7f6;
+  --bg-elevated: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --card-border: rgba(15, 23, 42, 0.09);
+  --card-border-hover: rgba(5, 150, 105, 0.45);
+  --spotlight-color: rgba(5, 150, 105, 0.09);
+
+  --text-main: #0f172a;
+  --text-dim: #475569;
+  --text-faint: #64748b;
+
+  --brand-emerald: #059669;
+  --brand-teal: #0d9488;
+  --brand-amber: #d97706;
+
+  --chip-bg: rgba(5, 150, 105, 0.08);
+  --chip-border: rgba(5, 150, 105, 0.22);
+  --nav-glass: rgba(255, 255, 255, 0.88);
+  --shadow-xl: 0 20px 40px -15px rgba(15, 23, 42, 0.08);
+}

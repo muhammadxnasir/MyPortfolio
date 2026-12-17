@@ -1,0 +1,12 @@
+{
+  "name": "muhammad-nasir-portfolio-v2",
+  "version": "2.0.0",
+  "description": "Obsidian & Emerald Bento Portfolio with interactive project architecture viewer, SCSS modules, and Docker",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/main.css --style=compressed",
+    "sass:watch": "sass --watch scss/main.scss:css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}

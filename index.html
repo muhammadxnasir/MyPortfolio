@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Nasir — Computer Science Student & Software Developer in Karachi, Pakistan." />
+  <title>Muhammad Nasir — Software &amp; Systems Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <!-- Top Reading Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Spotlight Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Ambient Mesh -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="mesh-blob blob-emerald"></div>
+    <div class="mesh-blob blob-amber"></div>
+    <div class="noise-layer"></div>
+  </div>
+
+  <!-- Floating Pill Navigation -->
+  <header class="floating-header" id="top">
+    <div class="nav-shell">
+      <a href="#top" class="logo-link">
+        <span class="logo-badge">MN_</span>
+        <span class="logo-name">Muhammad Nasir</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#experience" class="nav-item">Experience</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#certifications" class="nav-item">Certifications</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-btn" id="theme-btn" aria-label="Switch Theme" title="Toggle Dark / Light Mode">
+          <svg class="sun-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn burger-btn" id="burger-btn" aria-expanded="false" aria-controls="nav-menu" aria-label="Open Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-left reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            <span>Computer Science Student &bull; Karachi, Pakistan</span>
+          </div>
+
+          <h1 class="display-title">
+            Engineering <span class="accent-gradient">Data-Driven</span> Software With Visual Precision.
+          </h1>
+
+          <p class="hero-lead">
+            I&rsquo;m <strong>Muhammad Nasir</strong>. I build database-driven applications and solve technical problems, with a designer&rsquo;s eye for how things look and work.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="cta-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="cta-ghost">Get in touch</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <span class="metric-num">3+</span>
+              <span class="metric-label">Core Systems Built</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-box">
+              <span class="metric-num">5</span>
+              <span class="metric-label">Industry Certifications</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-box">
+              <span class="metric-num">BSCS</span>
+              <span class="metric-label">MAJU Karachi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal + Glance Card -->
+        <div class="hero-right reveal">
+          <div class="terminal-window">
+            <div class="terminal-bar">
+              <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">nasir@maju-dev:~/profile</span>
+              <span class="terminal-badge">ONLINE</span>
+            </div>
+
+            <div class="terminal-body">
+              <div class="cmd-line">
+                <span class="prompt">$</span>
+                <span class="typed-cmd" id="typed-cmd">cat at_a_glance.yml</span>
+              </div>
+
+              <div class="spec-grid">
+                <div class="spec-row">
+                  <span class="spec-key">university:</span>
+                  <span class="spec-val">Mohammad Ali Jinnah University</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">location:</span>
+                  <span class="spec-val">Karachi, Pakistan</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">focus:</span>
+                  <span class="spec-val">Software, databases, algorithms</span>
+                </div>
+                <div class="spec-row stack-row">
+                  <span class="spec-key">main_stack:</span>
+                  <div class="chip-list">
+                    <span class="chip">Python</span>
+                    <span class="chip">C#</span>
+                    <span class="chip">C++</span>
+                    <span class="chip">SQL Server</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Marquee Strip -->
+      <div class="tech-ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>PYTHON</span> &bull; <span>C# .NET WINFORMS</span> &bull; <span>C++ ALGORITHMS</span> &bull; <span>SQL SERVER</span> &bull; <span>FLASK REST API</span> &bull; <span>8086 ASSEMBLY</span> &bull; <span>LINUX &amp; DOCKER</span> &bull; <span>UI/UX DESIGN</span> &bull;
+          <span>PYTHON</span> &bull; <span>C# .NET WINFORMS</span> &bull; <span>C++ ALGORITHMS</span> &bull; <span>SQL SERVER</span> &bull; <span>FLASK REST API</span> &bull; <span>8086 ASSEMBLY</span> &bull; <span>LINUX &amp; DOCKER</span> &bull; <span>UI/UX DESIGN</span> &bull;
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT BENTO GRID -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">01 / PROFILE</span>
+          <h2>Structured Engineering &amp; Creative Execution</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-main spotlight-card reveal">
+            <h3>How I Build</h3>
+            <p class="bento-highlight">
+              I turn ideas into working software through structured system design and clear user experiences.
+            </p>
+            <p>
+              My projects use <strong>Python, Flask, WinForms and SQL Server</strong>, supported by object-oriented principles, data structures, algorithms and relational database design.
+            </p>
+            <p>
+              I also have experience in <strong>graphic design, entrepreneurship, business planning, research and technical presentations</strong>, which lets me approach problems from both an analytical and a creative angle.
+            </p>
+          </div>
+
+          <div class="bento-card spotlight-card reveal">
+            <div class="card-icon emerald">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>Database &amp; Backend</h3>
+            <p>Relational schemas, stored procedures, triggers, views, and RESTful Flask APIs built for data integrity.</p>
+          </div>
+
+          <div class="bento-card spotlight-card reveal">
+            <div class="card-icon amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3>Design &amp; Presentation</h3>
+            <p>Hands-on branding, visual hierarchy, and layout systems that make technical tools intuitive to use.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section-block">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">02 / EXPERIENCE</span>
+          <h2>Work &amp; Design Background</h2>
+        </div>
+
+        <article class="exp-card spotlight-card reveal">
+          <div class="exp-top">
+            <div>
+              <span class="exp-role">Graphic Design Intern</span>
+              <h3 class="exp-company">Krytix Solutions &mdash; 3 months</h3>
+            </div>
+            <span class="pill-date">Jul 2025 &ndash; Sep 2025</span>
+          </div>
+
+          <p class="exp-text">
+            Created visual materials in Canva and other design tools, testing different styles, layouts and colour themes. Gained hands-on practice in branding, visual storytelling and presentation design.
+          </p>
+
+          <div class="chip-list">
+            <span class="chip">Canva</span>
+            <span class="chip">Graphic Design</span>
+            <span class="chip">Branding</span>
+            <span class="chip">Visual Communication</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="sec-head-split reveal">
+          <div class="sec-head">
+            <span class="sec-kicker">03 / FEATURED WORK</span>
+            <h2>Projects</h2>
+            <p class="sec-desc">Application development, databases, algorithms and low-level programming.</p>
+          </div>
+
+          <div class="tabs-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="tab-btn is-active" data-cat="all">All (3)</button>
+            <button type="button" class="tab-btn" data-cat="app">Application Dev</button>
+            <button type="button" class="tab-btn" data-cat="algo">Algorithms</button>
+            <button type="button" class="tab-btn" data-cat="lowlevel">Low-Level</button>
+          </div>
+        </div>
+
+        <div class="projects-wrapper">
+          <!-- Project 1 -->
+          <article class="proj-card spotlight-card reveal" data-cat="app">
+            <div class="proj-header">
+              <span class="proj-domain">Application development</span>
+              <span class="proj-year">2026</span>
+            </div>
+
+            <h3 class="proj-name">Internship Application Tracking System</h3>
+            <p class="proj-intro">
+              A desktop application that brings student records, employers, applications, interviews and outcomes into one connected workflow.
+            </p>
+
+            <ul class="proj-points">
+              <li>C# .NET WinForms dashboard with student and company management, interview scheduling and reporting.</li>
+              <li>Application states: <strong>Pending</strong>, <strong>Selected</strong> and <strong>Rejected</strong>.</li>
+              <li>SQL Server database with keys, stored procedures, views, triggers and joins, connected to the UI through a Flask REST API.</li>
+            </ul>
+
+            <div class="proj-footer">
+              <div class="chip-list">
+                <span class="chip">C#</span>
+                <span class="chip">.NET WinForms</span>
+                <span class="chip">Python</span>
+                <span class="chip">Flask</span>
+                <span class="chip">SQL Server</span>
+                <span class="chip">REST API</span>
+              </div>
+              <button type="button" class="arch-btn" data-project="p1">View Architecture &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="proj-card spotlight-card reveal" data-cat="algo">
+            <div class="proj-header">
+              <span class="proj-domain">Data structures and algorithms</span>
+              <span class="proj-year">Jun &ndash; Jul 2026</span>
+            </div>
+
+            <h3 class="proj-name">Dynamic Multi-Processor Job Scheduling System</h3>
+            <p class="proj-intro">
+              A C++ system that schedules jobs across multiple processors by profit and deadline, assigning each job to the earliest available processor.
+            </p>
+
+            <ul class="proj-points">
+              <li>Max Heap and Min Heap structures manage job priority and processor availability.</li>
+              <li>New jobs can be accepted while the system is running.</li>
+              <li>Applies algorithm design, optimization and resource allocation.</li>
+            </ul>
+
+            <div class="proj-footer">
+              <div class="chip-list">
+                <span class="chip">C++</span>
+                <span class="chip">Priority Queues</span>
+                <span class="chip">Max Heap</span>
+                <span class="chip">Min Heap</span>
+                <span class="chip">Scheduling</span>
+              </div>
+              <button type="button" class="arch-btn" data-project="p2">View Architecture &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="proj-card spotlight-card reveal" data-cat="lowlevel">
+            <div class="proj-header">
+              <span class="proj-domain">Low-level programming</span>
+              <span class="proj-year badge-wip">In progress</span>
+            </div>
+
+            <h3 class="proj-name">Assembly Language Text Editor</h3>
+            <p class="proj-intro">
+              A Notepad-style text editor in 8086 Assembly, built to understand how text input and editing work at the lowest level.
+            </p>
+
+            <ul class="proj-points">
+              <li>Keyboard input and character handling.</li>
+              <li>A simple text-editing workflow implemented in 8086 Assembly.</li>
+            </ul>
+
+            <div class="proj-footer">
+              <div class="chip-list">
+                <span class="chip">8086 Assembly</span>
+                <span class="chip">Low-level programming</span>
+              </div>
+              <button type="button" class="arch-btn" data-project="p3">View Architecture &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section-block">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">04 / EDUCATION</span>
+          <h2>Academic Foundation</h2>
+        </div>
+
+        <article class="edu-box spotlight-card reveal">
+          <div class="edu-top">
+            <div>
+              <h3>BS Computer Science</h3>
+              <p class="edu-uni">Mohammad Ali Jinnah University, Karachi, Pakistan</p>
+            </div>
+            <span class="pill-date pill-live">Currently pursuing</span>
+          </div>
+          <p class="edu-summary">
+            Coursework and practice across programming, data structures and algorithms, operating systems, computer organization and relational database systems.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">05 / CAPABILITIES</span>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-bento">
+          <div class="skill-box spotlight-card reveal">
+            <span class="skill-num">01</span>
+            <h3>Programming</h3>
+            <div class="chip-list">
+              <span class="chip">C++</span>
+              <span class="chip">Python</span>
+              <span class="chip">C#</span>
+              <span class="chip">8086 Assembly</span>
+            </div>
+          </div>
+
+          <div class="skill-box spotlight-card reveal">
+            <span class="skill-num">02</span>
+            <h3>Web and application development</h3>
+            <div class="chip-list">
+              <span class="chip">Flask</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">.NET WinForms</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-box spotlight-card reveal">
+            <span class="skill-num">03</span>
+            <h3>Databases</h3>
+            <div class="chip-list">
+              <span class="chip">Microsoft SQL Server</span>
+              <span class="chip">SSMS 2022</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Joins</span>
+              <span class="chip">Stored Procedures</span>
+              <span class="chip">Views</span>
+              <span class="chip">Triggers</span>
+            </div>
+          </div>
+
+          <div class="skill-box spotlight-card reveal">
+            <span class="skill-num">04</span>
+            <h3>CS foundations</h3>
+            <div class="chip-list">
+              <span class="chip">Data Structures</span>
+              <span class="chip">Algorithms</span>
+              <span class="chip">OOP</span>
+              <span class="chip">Operating Systems</span>
+              <span class="chip">Linux</span>
+            </div>
+          </div>
+
+          <div class="skill-box spotlight-card reveal">
+            <span class="skill-num">05</span>
+            <h3>Design and productivity</h3>
+            <div class="chip-list">
+              <span class="chip">Canva</span>
+              <span class="chip">Graphic Design</span>
+              <span class="chip">Presentation Design</span>
+              <span class="chip">Visual Layouts</span>
+            </div>
+          </div>
+
+          <div class="skill-box spotlight-card reveal">
+            <span class="skill-num">06</span>
+            <h3>Tools and platforms</h3>
+            <div class="chip-list">
+              <span class="chip">Ubuntu</span>
+              <span class="chip">Linux Terminal</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Cisco Networking Academy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section-block">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">06 / CERTIFICATIONS</span>
+          <h2>Verified Credentials</h2>
+        </div>
+
+        <div class="certs-layout">
+          <article class="cert-box spotlight-card reveal">
+            <div class="cert-top">
+              <span class="issuer">IBM, Coursera</span>
+              <span class="cert-time">Dec 2026</span>
+            </div>
+            <h3>Hands-on Introduction to Linux Commands and Shell Scripting</h3>
+            <a href="#certifications" class="verify-btn">Verify credential &nearr;</a>
+          </article>
+
+          <article class="cert-box spotlight-card reveal">
+            <div class="cert-top">
+              <span class="issuer">Mohammad Ali Jinnah University</span>
+              <span class="cert-time">Jun 2026</span>
+            </div>
+            <h3>Introduction to Azure Cloud: AZ-900 Certification Prep Workshop</h3>
+          </article>
+
+          <article class="cert-box spotlight-card reveal">
+            <div class="cert-top">
+              <span class="issuer">Saylor University</span>
+              <span class="cert-time">Jun 2026</span>
+            </div>
+            <h3>Introduction to Modern Database Systems</h3>
+            <p class="cred-code">Credential ID: <code>7478151631MN</code></p>
+          </article>
+
+          <article class="cert-box spotlight-card reveal">
+            <div class="cert-top">
+              <span class="issuer">Cisco Networking Academy</span>
+              <span class="cert-time">Dec 2025</span>
+            </div>
+            <h3>Industrial Networking Essentials</h3>
+          </article>
+
+          <article class="cert-box spotlight-card reveal">
+            <div class="cert-top">
+              <span class="issuer">IBM</span>
+              <span class="cert-time">Verified</span>
+            </div>
+            <h3>Introduction to Cyber Security</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="cta-banner spotlight-card reveal">
+          <span class="sec-kicker">07 / CONTACT</span>
+          <h2>Have a project or an idea to discuss?</h2>
+          <p>
+            I&rsquo;m open to connecting, hearing about opportunities and talking through interesting ideas.
+          </p>
+
+          <div class="cta-buttons">
+            <a href="mailto:muhammadnasir22.52@gmail.com" class="cta-primary">
+              <span>muhammadnasir22.52@gmail.com</span>
+            </a>
+
+            <button type="button" class="cta-ghost" id="copy-btn" data-email="muhammadnasir22.52@gmail.com">
+              <span id="copy-label">Copy Email</span>
+            </button>
+
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="cta-ghost">
+              <span>LinkedIn &nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="arch-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="sec-kicker" id="modal-tag">SYSTEM ARCHITECTURE</span>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-desc" class="modal-body-text"></p>
+      <div class="modal-diagram" id="modal-flow"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Muhammad Nasir. Designed and developed by Muhammad Nasir.</p>
+      <a href="#top" class="top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

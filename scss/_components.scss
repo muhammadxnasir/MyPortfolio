@@ -1,0 +1,199 @@
+// Floating Pill Header
+.floating-header {
+  position: sticky;
+  top: 14px;
+  z-index: 1200;
+  padding: 0 1rem;
+
+  .nav-shell {
+    max-width: 1120px;
+    margin: 0 auto;
+    height: 62px;
+    padding: 0 1rem 0 1.25rem;
+    border-radius: 999px;
+    background: var(--nav-glass);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--card-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: $font-display;
+  font-weight: 700;
+
+  .logo-badge {
+    font-family: $font-mono;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 0.28rem 0.55rem;
+    border-radius: 8px;
+    background: var(--brand-emerald);
+    color: #051b11;
+  }
+}
+
+.nav-menu {
+  @media (max-width: #{$bp-lg - 1px}) {
+    position: fixed;
+    top: 86px;
+    left: 1rem;
+    right: 1rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px);
+    transition: all 0.25s ease;
+
+    &.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+
+  @include up($bp-lg) {
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+  }
+
+  .nav-item {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-dim);
+    transition: color 0.2s ease;
+
+    &:hover,
+    &.active {
+      color: var(--brand-emerald);
+    }
+  }
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  color: var(--text-main);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: var(--brand-emerald);
+  }
+}
+
+[data-theme="dark"] .moon-svg { display: none; }
+[data-theme="light"] .sun-svg { display: none; }
+
+.burger-btn {
+  flex-direction: column;
+  gap: 4px;
+
+  @include up($bp-lg) {
+    display: none;
+  }
+
+  span {
+    width: 16px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+  }
+}
+
+// Buttons
+.cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--brand-emerald), var(--brand-teal));
+  color: #041d13;
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -6px rgba(16, 185, 129, 0.5);
+  }
+}
+
+.cta-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: var(--brand-emerald);
+    transform: translateY(-2px);
+  }
+}
+
+// Spotlight Bento Card
+.spotlight-card {
+  @include bento-surface;
+  padding: 1.75rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+
+  &:hover {
+    border-color: var(--card-border-hover);
+  }
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chip {
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.28rem 0.68rem;
+  border-radius: 8px;
+  background: var(--chip-bg);
+  color: var(--brand-emerald);
+  border: 1px solid var(--chip-border);
+}
