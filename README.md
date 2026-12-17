@@ -7,7 +7,7 @@ Live Links
 - GitHub Repository: https://github.com/muhammadxnasir/MyPortfolio
 - Live Website (GitHub Pages): https://muhammadxnasir.github.io/MyPortfolio/
 
-Project Structure
+Project Structure:
 
 tportfolio/
 ├── css/            (Compiled CSS output)
