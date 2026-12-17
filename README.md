@@ -1,20 +1,50 @@
-# Muhammad Nasir — Remodified Portfolio (v2)
+Muhammad Nasir — Personal Portfolio
 
-A completely redesigned **Obsidian & Emerald Bento** personal portfolio with a floating pill navbar, live terminal profile card, scrolling tech marquee, interactive project architecture modal, modular SCSS, and Docker deployment.
+A responsive personal portfolio website built with HTML, modular SCSS, and JavaScript. This project is containerized using a Dockerfile for local deployment and deployed publicly via GitHub Pages.
 
-## What Changed in v2
+Live Links
 
-- **New Visual Identity:** Deep obsidian dark mode + crisp light mode with emerald/teal/amber accents, `Syne` display typography, cursor spotlight glow, and top reading progress bar.
-- **Floating Pill Navigation:** Centered glassmorphic floating header with ScrollSpy and mobile drawer menu.
-- **Interactive Terminal Card & Tech Marquee:** Replaced static summary blocks with a terminal-styled `at_a_glance.yml` card and infinite tech ticker.
-- **Interactive Project Architecture Modal:** Click **View Architecture ->** on any project card to inspect its system data flow diagram.
-- **Modular SCSS + Multi-Stage Docker:** Clean 6-file SCSS architecture (`scss/`) compiled automatically during `docker build`.
+- GitHub Repository: https://github.com/muhammadxnasir/MyPortfolio
+- Live Website (GitHub Pages): https://muhammadxnasir.github.io/MyPortfolio/
 
-## Run with Docker
+Project Structure
 
-```bash
-docker build -t muhammad-nasir-portfolio .
-docker run -d -p 8080:80 --name portfolio-v2 muhammad-nasir-portfolio
-```
+tportfolio/
+├── css/            (Compiled CSS output)
+├── js/             (Interactive scripts)
+├── scss/           (Modular SCSS stylesheets)
+├── index.html      (Main portfolio page)
+├── Dockerfile      (Docker build instructions)
+├── package.json    (Project metadata and Sass dependencies)
+└── README.md       (Project documentation)
 
-Visit `http://localhost:8080`.
+Run Locally with Docker
+
+Clone the repository and navigate into the project folder:
+
+    git clone https://github.com/muhammadxnasir/MyPortfolio.git
+    cd MyPortfolio
+
+Build the Docker image:
+
+    sudo docker build -t tportfolio .
+
+Run the container on port 8080:
+
+    sudo docker run -d -p 8080:80 --name portfolio-site tportfolio
+
+Verify the container is running:
+
+    sudo docker ps
+
+Open your browser and visit:
+
+    http://localhost:8080
+
+Stop the Container
+
+    sudo docker stop portfolio-site
+
+Deployment
+
+This site is deployed automatically from the main branch (/(root)) using GitHub Pages.
